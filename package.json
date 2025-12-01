@@ -15,7 +15,7 @@
   "description": "",
   "dependencies": {
     "@doist/ui-extensions-core": "^4.2.1",
-    "express": "^5.1.0",
+    "express": "^5.2.0",
     "nodemon": "^3.1.9",
     "ts-node": "^10.9.2",
     "typescript": "^5.8.3"
